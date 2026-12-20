@@ -1,0 +1,31 @@
+{
+  "@context": [
+    "https://schema.org",
+    "https://www.w3.org/ns/pub-context"
+  ],
+  "type": "Book",
+  "id": "https://bucklerfamily.estate/ebooks/publications/tymawr-deaths.jsonld#book",
+  "url": "https://bucklerfamily.estate/ebooks/tymawr-deaths/",
+  "name": "The Tŷ Mawr Deaths",
+  "inLanguage": "en-GB",
+  "datePublished": "2026-10-20",
+  "author": {
+    "@id": "https://bucklerfamily.estate/#org",
+    "@type": "Organization",
+    "name": "DATRO CONSORTIUM LIMITED",
+    "url": "https://bucklerfamily.estate/"
+  },
+  "publisher": {
+    "@id": "https://bucklerfamily.estate/#org",
+    "@type": "Organization",
+    "name": "DATRO CONSORTIUM LIMITED",
+    "url": "https://bucklerfamily.estate/"
+  },
+  "readingOrder": [
+    "https://bucklerfamily.estate/ebooks/tymawr-deaths/"
+  ],
+  "resources": [
+    "https://bucklerfamily.estate/ebooks/covers/tymawr-deaths-1.0.0.jpg",
+    "https://bucklerfamily.estate/ebooks/publications/tymawr-deaths.jsonld"
+  ]
+}
