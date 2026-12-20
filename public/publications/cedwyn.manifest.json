@@ -1,0 +1,31 @@
+{
+  "@context": [
+    "https://schema.org",
+    "https://www.w3.org/ns/pub-context"
+  ],
+  "type": "Book",
+  "id": "https://bucklerfamily.estate/ebooks/publications/cedwyn.jsonld#book",
+  "url": "https://bucklerfamily.estate/ebooks/cedwyn/",
+  "name": "Cedwyn: Names, Places, Legend and Title of Tŷ Mawr",
+  "inLanguage": "en-GB",
+  "datePublished": "2026-10-20",
+  "author": {
+    "@id": "https://bucklerfamily.estate/#org",
+    "@type": "Organization",
+    "name": "DATRO CONSORTIUM LIMITED",
+    "url": "https://bucklerfamily.estate/"
+  },
+  "publisher": {
+    "@id": "https://bucklerfamily.estate/#org",
+    "@type": "Organization",
+    "name": "DATRO CONSORTIUM LIMITED",
+    "url": "https://bucklerfamily.estate/"
+  },
+  "readingOrder": [
+    "https://bucklerfamily.estate/ebooks/cedwyn/"
+  ],
+  "resources": [
+    "https://bucklerfamily.estate/ebooks/covers/cedwyn-0.1.0.jpg",
+    "https://bucklerfamily.estate/ebooks/publications/cedwyn.jsonld"
+  ]
+}

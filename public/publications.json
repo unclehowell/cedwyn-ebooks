@@ -1,0 +1,586 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Collection",
+  "@id": "https://bucklerfamily.estate/ebooks/publications.json#collection",
+  "name": "Publication Identity Graph — Tŷ Mawr (Great House) e-books",
+  "url": "https://bucklerfamily.estate/ebooks/",
+  "dateModified": "2026-12-20",
+  "publisher": {
+    "@id": "https://bucklerfamily.estate/#org",
+    "@type": "Organization",
+    "name": "DATRO CONSORTIUM LIMITED",
+    "url": "https://bucklerfamily.estate/"
+  },
+  "hasPart": [
+    {
+      "@type": "Book",
+      "@id": "https://bucklerfamily.estate/ebooks/publications/latest-working-theory.jsonld#book",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "bucklerfamily.estate publication ID",
+        "value": "latest-working-theory"
+      },
+      "name": "Latest Working Theory",
+      "alternateName": "Great House Farm and Tŷ Mawr Case Assessment and Strategic Communication Framework",
+      "bookEdition": "0.1.0",
+      "version": "0.1.0",
+      "numberOfPages": 12,
+      "inLanguage": "en-GB",
+      "datePublished": "2026-12-05",
+      "publisher": {
+        "@id": "https://bucklerfamily.estate/#org",
+        "@type": "Organization",
+        "name": "DATRO CONSORTIUM LIMITED",
+        "url": "https://bucklerfamily.estate/"
+      },
+      "author": {
+        "@id": "https://bucklerfamily.estate/#org",
+        "@type": "Organization",
+        "name": "DATRO CONSORTIUM LIMITED",
+        "url": "https://bucklerfamily.estate/"
+      },
+      "url": "https://bucklerfamily.estate/ebooks/latest-working-theory/",
+      "sameAs": [
+        "https://ebooks.bucklerfamily.estate/latest-working-theory/"
+      ],
+      "isPartOf": {
+        "@type": "Collection",
+        "@id": "https://bucklerfamily.estate/ebooks/publications.json#collection",
+        "name": "Tŷ Mawr (Great House) e-books"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0.00",
+        "priceCurrency": "GBP",
+        "url": "https://bucklerfamily.estate/ebooks/latest-working-theory/",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://bucklerfamily.estate/ebooks/publications/great-house-farm-wiki.jsonld#book",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "bucklerfamily.estate publication ID",
+        "value": "great-house-farm-wiki"
+      },
+      "name": "Great House Farm (Tŷ Mawr), Llandough — The Wiki",
+      "alternateName": "The Legal Wiki as a book",
+      "bookEdition": "0.2.1",
+      "version": "0.2.1",
+      "numberOfPages": 1987,
+      "inLanguage": "en-GB",
+      "datePublished": "2026-10-20",
+      "publisher": {
+        "@id": "https://bucklerfamily.estate/#org",
+        "@type": "Organization",
+        "name": "DATRO CONSORTIUM LIMITED",
+        "url": "https://bucklerfamily.estate/"
+      },
+      "author": {
+        "@id": "https://bucklerfamily.estate/#org",
+        "@type": "Organization",
+        "name": "DATRO CONSORTIUM LIMITED",
+        "url": "https://bucklerfamily.estate/"
+      },
+      "url": "https://bucklerfamily.estate/ebook/",
+      "sameAs": [
+        "https://bucklerfamily.estate/ebook/"
+      ],
+      "isPartOf": {
+        "@type": "Collection",
+        "@id": "https://bucklerfamily.estate/ebooks/publications.json#collection",
+        "name": "Tŷ Mawr (Great House) e-books"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "4.99",
+        "priceCurrency": "GBP",
+        "url": "https://bucklerfamily.estate/ebook/",
+        "availability": "https://schema.org/InStock"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://bucklerfamily.estate/ebooks/publications/great-house-farm-wiki.jsonld#cover",
+        "contentUrl": "https://bucklerfamily.estate/ebooks/covers/great-house-farm-wiki-0.2.1.jpg",
+        "caption": "Original cover of Great House Farm (Tŷ Mawr), Llandough — The Wiki (0.2.1)",
+        "creditText": "bucklerfamily.estate publication asset registry",
+        "representativeOfPage": true
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://bucklerfamily.estate/ebooks/publications/fcg-fraud-concealment-and-government-involvement.jsonld#book",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "bucklerfamily.estate publication ID",
+        "value": "fcg-fraud-concealment-and-government-involvement"
+      },
+      "name": "Concealment and Government Involvement",
+      "alternateName": "Great House Farm / Tŷ Mawr — our case and lines of enquiry",
+      "bookEdition": "1.0.0",
+      "version": "1.0.0",
+      "numberOfPages": 232,
+      "inLanguage": "en-GB",
+      "datePublished": "2026-10-20",
+      "publisher": {
+        "@id": "https://bucklerfamily.estate/#org",
+        "@type": "Organization",
+        "name": "DATRO CONSORTIUM LIMITED",
+        "url": "https://bucklerfamily.estate/"
+      },
+      "author": {
+        "@id": "https://bucklerfamily.estate/#org",
+        "@type": "Organization",
+        "name": "DATRO CONSORTIUM LIMITED",
+        "url": "https://bucklerfamily.estate/"
+      },
+      "url": "https://bucklerfamily.estate/ebooks/fcg/",
+      "sameAs": [
+        "https://ebooks.bucklerfamily.estate/fcg/"
+      ],
+      "isPartOf": {
+        "@type": "Collection",
+        "@id": "https://bucklerfamily.estate/ebooks/publications.json#collection",
+        "name": "Tŷ Mawr (Great House) e-books"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "4.99",
+        "priceCurrency": "GBP",
+        "url": "https://bucklerfamily.estate/ebooks/fcg/",
+        "availability": "https://schema.org/InStock"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://bucklerfamily.estate/ebooks/publications/fcg-fraud-concealment-and-government-involvement.jsonld#cover",
+        "contentUrl": "https://bucklerfamily.estate/ebooks/covers/fcg-fraud-concealment-and-government-involvement-1.0.0.jpg",
+        "caption": "Original cover of Concealment and Government Involvement (1.0.0)",
+        "creditText": "bucklerfamily.estate publication asset registry",
+        "representativeOfPage": true
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://bucklerfamily.estate/ebooks/publications/words-on-the-record.jsonld#book",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "bucklerfamily.estate publication ID",
+        "value": "words-on-the-record"
+      },
+      "name": "Words on the Record",
+      "alternateName": "Tŷ Mawr (Great House): the language of the court, the Land Registry and the council, read closely",
+      "bookEdition": "0.1.0",
+      "version": "0.1.0",
+      "numberOfPages": 54,
+      "inLanguage": "en-GB",
+      "datePublished": "2026-11-11",
+      "publisher": {
+        "@id": "https://bucklerfamily.estate/#org",
+        "@type": "Organization",
+        "name": "DATRO CONSORTIUM LIMITED",
+        "url": "https://bucklerfamily.estate/"
+      },
+      "author": {
+        "@id": "https://bucklerfamily.estate/#org",
+        "@type": "Organization",
+        "name": "DATRO CONSORTIUM LIMITED",
+        "url": "https://bucklerfamily.estate/"
+      },
+      "url": "https://bucklerfamily.estate/ebooks/words-on-the-record/",
+      "sameAs": [
+        "https://ebooks.bucklerfamily.estate/words-on-the-record/"
+      ],
+      "isPartOf": {
+        "@type": "Collection",
+        "@id": "https://bucklerfamily.estate/ebooks/publications.json#collection",
+        "name": "Tŷ Mawr (Great House) e-books"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "4.99",
+        "priceCurrency": "GBP",
+        "url": "https://bucklerfamily.estate/ebooks/words-on-the-record/",
+        "availability": "https://schema.org/InStock"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://bucklerfamily.estate/ebooks/publications/words-on-the-record.jsonld#cover",
+        "contentUrl": "https://bucklerfamily.estate/ebooks/covers/words-on-the-record-0.1.0.jpg",
+        "caption": "Original cover of Words on the Record (0.1.0)",
+        "creditText": "bucklerfamily.estate publication asset registry",
+        "representativeOfPage": true
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://bucklerfamily.estate/ebooks/publications/project-management.jsonld#book",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "bucklerfamily.estate publication ID",
+        "value": "project-management"
+      },
+      "name": "Great House Farm Projects",
+      "alternateName": "The PRINCE2 project dossier of the Tŷ Mawr digital estate and its evidence-recovery programme",
+      "bookEdition": "1.0.0",
+      "version": "1.0.0",
+      "numberOfPages": 187,
+      "inLanguage": "en-GB",
+      "datePublished": "2026-10-20",
+      "publisher": {
+        "@id": "https://bucklerfamily.estate/#org",
+        "@type": "Organization",
+        "name": "DATRO CONSORTIUM LIMITED",
+        "url": "https://bucklerfamily.estate/"
+      },
+      "author": {
+        "@id": "https://bucklerfamily.estate/#org",
+        "@type": "Organization",
+        "name": "DATRO CONSORTIUM LIMITED",
+        "url": "https://bucklerfamily.estate/"
+      },
+      "url": "https://bucklerfamily.estate/ebooks/projects/",
+      "sameAs": [
+        "https://ebooks.bucklerfamily.estate/projects/"
+      ],
+      "isPartOf": {
+        "@type": "Collection",
+        "@id": "https://bucklerfamily.estate/ebooks/publications.json#collection",
+        "name": "Tŷ Mawr (Great House) e-books"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "4.99",
+        "priceCurrency": "GBP",
+        "url": "https://bucklerfamily.estate/ebooks/projects/",
+        "availability": "https://schema.org/InStock"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://bucklerfamily.estate/ebooks/publications/project-management.jsonld#cover",
+        "contentUrl": "https://bucklerfamily.estate/ebooks/covers/project-management-1.0.0.jpg",
+        "caption": "Original cover of Great House Farm Projects (1.0.0)",
+        "creditText": "bucklerfamily.estate publication asset registry",
+        "representativeOfPage": true
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://bucklerfamily.estate/ebooks/publications/dartboard-disclosure.jsonld#book",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "bucklerfamily.estate publication ID",
+        "value": "dartboard-disclosure"
+      },
+      "name": "The Disclosure Dartboard",
+      "alternateName": "Institutions and their escalation ladders",
+      "bookEdition": "1.0.2",
+      "version": "1.0.2",
+      "numberOfPages": 404,
+      "inLanguage": "en-GB",
+      "datePublished": "2026-10-20",
+      "publisher": {
+        "@id": "https://bucklerfamily.estate/#org",
+        "@type": "Organization",
+        "name": "DATRO CONSORTIUM LIMITED",
+        "url": "https://bucklerfamily.estate/"
+      },
+      "author": {
+        "@id": "https://bucklerfamily.estate/#org",
+        "@type": "Organization",
+        "name": "DATRO CONSORTIUM LIMITED",
+        "url": "https://bucklerfamily.estate/"
+      },
+      "url": "https://bucklerfamily.estate/ebooks/dartboard/",
+      "sameAs": [
+        "https://ebooks.bucklerfamily.estate/dartboard/"
+      ],
+      "isPartOf": {
+        "@type": "Collection",
+        "@id": "https://bucklerfamily.estate/ebooks/publications.json#collection",
+        "name": "Tŷ Mawr (Great House) e-books"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "4.99",
+        "priceCurrency": "GBP",
+        "url": "https://bucklerfamily.estate/ebooks/dartboard/",
+        "availability": "https://schema.org/InStock"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://bucklerfamily.estate/ebooks/publications/dartboard-disclosure.jsonld#cover",
+        "contentUrl": "https://bucklerfamily.estate/ebooks/covers/dartboard-disclosure-1.0.2.jpg",
+        "caption": "Original cover of The Disclosure Dartboard (1.0.2)",
+        "creditText": "bucklerfamily.estate publication asset registry",
+        "representativeOfPage": true
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://bucklerfamily.estate/ebooks/publications/tymawr-deaths.jsonld#book",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "bucklerfamily.estate publication ID",
+        "value": "tymawr-deaths"
+      },
+      "name": "The Tŷ Mawr Deaths",
+      "alternateName": "A casebook on the timing of the Williams and Buckler deaths at Great House Farm, Llandough, 1855–1990",
+      "bookEdition": "1.0.0",
+      "version": "1.0.0",
+      "numberOfPages": 69,
+      "inLanguage": "en-GB",
+      "datePublished": "2026-10-20",
+      "publisher": {
+        "@id": "https://bucklerfamily.estate/#org",
+        "@type": "Organization",
+        "name": "DATRO CONSORTIUM LIMITED",
+        "url": "https://bucklerfamily.estate/"
+      },
+      "author": {
+        "@id": "https://bucklerfamily.estate/#org",
+        "@type": "Organization",
+        "name": "DATRO CONSORTIUM LIMITED",
+        "url": "https://bucklerfamily.estate/"
+      },
+      "url": "https://bucklerfamily.estate/ebooks/tymawr-deaths/",
+      "sameAs": [
+        "https://ebooks.bucklerfamily.estate/tymawr-deaths/"
+      ],
+      "isPartOf": {
+        "@type": "Collection",
+        "@id": "https://bucklerfamily.estate/ebooks/publications.json#collection",
+        "name": "Tŷ Mawr (Great House) e-books"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "4.99",
+        "priceCurrency": "GBP",
+        "url": "https://bucklerfamily.estate/ebooks/tymawr-deaths/",
+        "availability": "https://schema.org/InStock"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://bucklerfamily.estate/ebooks/publications/tymawr-deaths.jsonld#cover",
+        "contentUrl": "https://bucklerfamily.estate/ebooks/covers/tymawr-deaths-1.0.0.jpg",
+        "caption": "Original cover of The Tŷ Mawr Deaths (1.0.0)",
+        "creditText": "bucklerfamily.estate publication asset registry",
+        "representativeOfPage": true
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://bucklerfamily.estate/ebooks/publications/recorded-incidents.jsonld#book",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "bucklerfamily.estate publication ID",
+        "value": "recorded-incidents"
+      },
+      "name": "Recorded Incidents",
+      "alternateName": "Tŷ Mawr in the police, court and press record, 1891–1989",
+      "bookEdition": "0.2.0",
+      "version": "0.2.0",
+      "numberOfPages": 44,
+      "inLanguage": "en-GB",
+      "datePublished": "2026-10-20",
+      "publisher": {
+        "@id": "https://bucklerfamily.estate/#org",
+        "@type": "Organization",
+        "name": "DATRO CONSORTIUM LIMITED",
+        "url": "https://bucklerfamily.estate/"
+      },
+      "author": {
+        "@id": "https://bucklerfamily.estate/#org",
+        "@type": "Organization",
+        "name": "DATRO CONSORTIUM LIMITED",
+        "url": "https://bucklerfamily.estate/"
+      },
+      "url": "https://bucklerfamily.estate/ebooks/recorded-incidents/",
+      "sameAs": [
+        "https://ebooks.bucklerfamily.estate/recorded-incidents/"
+      ],
+      "isPartOf": {
+        "@type": "Collection",
+        "@id": "https://bucklerfamily.estate/ebooks/publications.json#collection",
+        "name": "Tŷ Mawr (Great House) e-books"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "4.99",
+        "priceCurrency": "GBP",
+        "url": "https://bucklerfamily.estate/ebooks/recorded-incidents/",
+        "availability": "https://schema.org/InStock"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://bucklerfamily.estate/ebooks/publications/recorded-incidents.jsonld#cover",
+        "contentUrl": "https://bucklerfamily.estate/ebooks/covers/recorded-incidents-0.2.0.jpg",
+        "caption": "Original cover of Recorded Incidents (0.2.0)",
+        "creditText": "bucklerfamily.estate publication asset registry",
+        "representativeOfPage": true
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://bucklerfamily.estate/ebooks/publications/tymawr-heritage.jsonld#book",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "bucklerfamily.estate publication ID",
+        "value": "tymawr-heritage"
+      },
+      "name": "Tŷ Mawr",
+      "alternateName": "The history and heritage of Great House Farm, Llandough",
+      "bookEdition": "0.2.0",
+      "version": "0.2.0",
+      "numberOfPages": 43,
+      "inLanguage": "en-GB",
+      "datePublished": "2026-10-20",
+      "publisher": {
+        "@id": "https://bucklerfamily.estate/#org",
+        "@type": "Organization",
+        "name": "DATRO CONSORTIUM LIMITED",
+        "url": "https://bucklerfamily.estate/"
+      },
+      "author": {
+        "@id": "https://bucklerfamily.estate/#org",
+        "@type": "Organization",
+        "name": "DATRO CONSORTIUM LIMITED",
+        "url": "https://bucklerfamily.estate/"
+      },
+      "url": "https://bucklerfamily.estate/ebooks/tymawr-heritage/",
+      "sameAs": [
+        "https://ebooks.bucklerfamily.estate/tymawr-heritage/"
+      ],
+      "isPartOf": {
+        "@type": "Collection",
+        "@id": "https://bucklerfamily.estate/ebooks/publications.json#collection",
+        "name": "Tŷ Mawr (Great House) e-books"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "4.99",
+        "priceCurrency": "GBP",
+        "url": "https://bucklerfamily.estate/ebooks/tymawr-heritage/",
+        "availability": "https://schema.org/InStock"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://bucklerfamily.estate/ebooks/publications/tymawr-heritage.jsonld#cover",
+        "contentUrl": "https://bucklerfamily.estate/ebooks/covers/tymawr-heritage-0.2.0.jpg",
+        "caption": "Original cover of Tŷ Mawr (0.2.0)",
+        "creditText": "bucklerfamily.estate publication asset registry",
+        "representativeOfPage": true
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://bucklerfamily.estate/ebooks/publications/williams-buckler-family.jsonld#book",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "bucklerfamily.estate publication ID",
+        "value": "williams-buckler-family"
+      },
+      "name": "The Williams–Buckler Family",
+      "alternateName": "People, records and a family tree of Tŷ Mawr",
+      "bookEdition": "0.2.0",
+      "version": "0.2.0",
+      "numberOfPages": 34,
+      "inLanguage": "en-GB",
+      "datePublished": "2026-10-20",
+      "publisher": {
+        "@id": "https://bucklerfamily.estate/#org",
+        "@type": "Organization",
+        "name": "DATRO CONSORTIUM LIMITED",
+        "url": "https://bucklerfamily.estate/"
+      },
+      "author": {
+        "@id": "https://bucklerfamily.estate/#org",
+        "@type": "Organization",
+        "name": "DATRO CONSORTIUM LIMITED",
+        "url": "https://bucklerfamily.estate/"
+      },
+      "url": "https://bucklerfamily.estate/ebooks/williams-buckler-family/",
+      "sameAs": [
+        "https://ebooks.bucklerfamily.estate/williams-buckler-family/"
+      ],
+      "isPartOf": {
+        "@type": "Collection",
+        "@id": "https://bucklerfamily.estate/ebooks/publications.json#collection",
+        "name": "Tŷ Mawr (Great House) e-books"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "4.99",
+        "priceCurrency": "GBP",
+        "url": "https://bucklerfamily.estate/ebooks/williams-buckler-family/",
+        "availability": "https://schema.org/InStock"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://bucklerfamily.estate/ebooks/publications/williams-buckler-family.jsonld#cover",
+        "contentUrl": "https://bucklerfamily.estate/ebooks/covers/williams-buckler-family-0.2.0.jpg",
+        "caption": "Original cover of The Williams–Buckler Family (0.2.0)",
+        "creditText": "bucklerfamily.estate publication asset registry",
+        "representativeOfPage": true
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://bucklerfamily.estate/ebooks/publications/cedwyn.jsonld#book",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "bucklerfamily.estate publication ID",
+        "value": "cedwyn"
+      },
+      "name": "Cedwyn: Names, Places, Legend and Title of Tŷ Mawr",
+      "alternateName": "The old names of Great House Farm, Llandough, the places that carry them, the giant, the saint and the line of title from 1547",
+      "bookEdition": "0.1.0",
+      "version": "0.1.0",
+      "numberOfPages": 32,
+      "inLanguage": "en-GB",
+      "datePublished": "2026-10-20",
+      "publisher": {
+        "@id": "https://bucklerfamily.estate/#org",
+        "@type": "Organization",
+        "name": "DATRO CONSORTIUM LIMITED",
+        "url": "https://bucklerfamily.estate/"
+      },
+      "author": {
+        "@id": "https://bucklerfamily.estate/#org",
+        "@type": "Organization",
+        "name": "DATRO CONSORTIUM LIMITED",
+        "url": "https://bucklerfamily.estate/"
+      },
+      "url": "https://bucklerfamily.estate/ebooks/cedwyn/",
+      "sameAs": [
+        "https://ebooks.bucklerfamily.estate/cedwyn/"
+      ],
+      "isPartOf": {
+        "@type": "Collection",
+        "@id": "https://bucklerfamily.estate/ebooks/publications.json#collection",
+        "name": "Tŷ Mawr (Great House) e-books"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0.00",
+        "priceCurrency": "GBP",
+        "url": "https://bucklerfamily.estate/ebooks/cedwyn/",
+        "availability": "https://schema.org/InStock"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://bucklerfamily.estate/ebooks/publications/cedwyn.jsonld#cover",
+        "contentUrl": "https://bucklerfamily.estate/ebooks/covers/cedwyn-0.1.0.jpg",
+        "caption": "Original cover of Cedwyn: Names, Places, Legend and Title of Tŷ Mawr (0.1.0)",
+        "creditText": "bucklerfamily.estate publication asset registry",
+        "representativeOfPage": true
+      }
+    }
+  ],
+  "notes": [
+    "Persistent publication IDs are the identifier values; canonical URLs are the url values. Cover images come only from the publication asset registry under /ebooks/covers/, never image search.",
+    "Page-count reconciliation: Great House Farm (Tŷ Mawr), Llandough — The Wiki paid edition v0.2.1 is 1,987 pages; the free v0.0.1 archive edition is described as 2,033 pages. No 2,064-page edition is present in books.json or the repository; 2,064 is treated as a stale external listing, not a current edition.",
+    "Latest Working Theory has no cover asset in the registry; its image is omitted rather than substituted.",
+    "The 121-title Llandough–Leckwith Landscape Library is a separate collection; this graph covers the main shelf in books.json and the same record shape is the standard for library titles."
+  ]
+}
