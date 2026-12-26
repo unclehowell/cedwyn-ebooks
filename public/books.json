@@ -1,6 +1,21 @@
 {
-  "updated_utc": "2026-12-26T00:00:00Z",
+  "updated_utc": "2026-12-26T21:32:00Z",
   "books": [
+    {
+      "id": "grievances-2025-26",
+      "title": "The Good, the Bad and the Ugly: Researching Great House Farm 2025/26",
+      "subtitle": "Post Buckler v UK 1989 handling of enquiries",
+      "semver": "0.1.0",
+      "status": "on-sale",
+      "date": "2026-12-26",
+      "pages": 12,
+      "description": "Grievances report v0.1.0: 1,805 institutional case messages in 966 threads, good disclosures, delays and charges, vexatious bars, ICO and preservation position. Suspected, not alleged; no fraud finding; threshold not met.",
+      "whats_new": "0.1.0 (26 Dec 2026): first edition, free online text. Dashboard board at https://bucklerfamily.estate/theories/grievances-2025-26/",
+      "price": "£0.00",
+      "shop_url": "https://ebooks.bucklerfamily.estate/grievances-2025-26/",
+      "buy_url": null,
+      "source_site": "bucklerfamily.estate"
+    },
     {
       "id": "latest-working-theory",
       "title": "Latest Working Theory",

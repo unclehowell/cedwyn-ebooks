@@ -627,6 +627,44 @@
         "creditText": "bucklerfamily.estate publication asset registry",
         "representativeOfPage": true
       }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://bucklerfamily.estate/ebooks/publications/grievances-2025-26.jsonld#book",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "bucklerfamily.estate publication ID",
+        "value": "grievances-2025-26"
+      },
+      "name": "The Good, the Bad and the Ugly: Researching Great House Farm 2025/26",
+      "alternateName": "Post Buckler v UK 1989 handling of enquiries",
+      "bookEdition": "0.1.0",
+      "version": "0.1.0",
+      "numberOfPages": 12,
+      "inLanguage": "en-GB",
+      "datePublished": "2026-12-26",
+      "publisher": {
+        "@id": "https://bucklerfamily.estate/#org"
+      },
+      "author": {
+        "@id": "https://bucklerfamily.estate/#org"
+      },
+      "url": "https://bucklerfamily.estate/ebooks/grievances-2025-26/",
+      "sameAs": [
+        "https://ebooks.bucklerfamily.estate/grievances-2025-26/"
+      ],
+      "isPartOf": {
+        "@type": "Collection",
+        "@id": "https://bucklerfamily.estate/ebooks/publications.json#collection",
+        "name": "Tŷ Mawr (Great House) e-books"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0.00",
+        "priceCurrency": "GBP",
+        "url": "https://bucklerfamily.estate/ebooks/grievances-2025-26/",
+        "availability": "https://schema.org/InStock"
+      }
     }
   ],
   "notes": [

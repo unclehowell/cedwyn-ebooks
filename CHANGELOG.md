@@ -1,5 +1,10 @@
 # Changelog — Great House Farm e-book catalogue
 
+## 0.1.3 — 2026-12-26
+
+- Add grievances-2025-26 v0.1.0 free online-text ebook: The Good, the Bad and the Ugly: Researching Great House Farm 2025/26.
+
+
 ## [0.1.2] - 2026-11-19
 
 ### Fixed
