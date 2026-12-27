@@ -42,10 +42,13 @@ for(var i=0;i<els.length&&i<max;i++){var el=els[i];if(!el.firstChild)continue;va
       var go=box.querySelector('.sv-go');
       if(go){go.removeAttribute('href'); go.removeAttribute('data-edp-pdf'); go.removeAttribute('data-gb'); go.removeAttribute('data-title'); go.removeAttribute('data-ed'); go.removeAttribute('aria-haspopup'); go.style.opacity='.55'; go.style.pointerEvents='none'; go.textContent='Select a version';}
     });
-    /* rounds */
+    /* bundle offers and links removed from view */
     [].forEach.call(document.querySelectorAll('.eb-bundle, a[href="/all-four/"], a[href$="/all-four/"]'),function(el){ el.style.display='none'; });
+    /* grievances card uses its own cover */
+    var g=document.getElementById('grievances-2025-26');
+    if(g){var im=g.querySelector('.eb-cover img'); if(im) im.src='/covers/grievances-2025-26-0.2.0.svg';}
     var vs=document.getElementById('versions');
-    if(vs && /oldest|backwards|newest/i.test(vs.textContent||'') && /v0\.0\.2/.test(vs.textContent||'')){
+    if(vs && /oldest|backwards|newest/i.test(vs.textContent||'')){
       vs.innerHTML='<h2>About versions</h2><p>The latest released edition of every book is labelled <b>v0.0.1</b>. Earlier editions keep their release order with negative labels and stay free: the edition before is <b>-v0.0.1</b>, the one before that <b>-v0.0.2</b>, and so on. The next edition is shown as <b>v0.0.2 \u2014 coming soon</b> and is not selectable until it is released.</p><p>Version lists open on \u201cSelect a version\u201d: choose one to read or buy. Paid editions are \u00a34.99; free editions are \u00a30.00. Earlier editions remain available. There are no bundle offers or discounts; each book is bought on its own.</p>';
     }
   }
