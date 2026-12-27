@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-26T21:32:00Z",
+  "updated_utc": "2026-12-27T04:06:00Z",
   "books": [
     {
       "id": "grievances-2025-26",
@@ -14,22 +14,8 @@
       "price": "£0.00",
       "shop_url": "https://ebooks.bucklerfamily.estate/grievances-2025-26/",
       "buy_url": null,
-      "source_site": "bucklerfamily.estate"
-    },
-    {
-      "id": "latest-working-theory",
-      "title": "Latest Working Theory",
-      "subtitle": "Great House Farm and Tŷ Mawr Case Assessment and Strategic Communication Framework",
-      "semver": "0.1.0",
-      "status": "on-sale",
-      "date": "2026-12-05",
-      "pages": 12,
-      "description": "Evidence-based assessment of concealment questions, statutory remedies, counter-evidence, and strategic communications. Working analytical brief for legal review, repository governance, and calibrated press engagement. Corrected four-unit parcel model (A1, A2, B, C), Takhar and LRA 2002 Sch 4/8 analysis, Court Drills anomalies, and immediate ICR / OC2 next actions.",
-      "whats_new": "0.1.0 (5 Dec 2026): first edition. Full text of the 5 December 2026 analytical brief: executive summary, corrected parcel model, five pillars with evidentiary status, legal assessment (Takhar, s.32 Limitation, Sch 4/8), counter-evidence, calibrated press framework, website enhancement criteria, risks and sequential next actions.",
-      "price": "£0.00",
-      "shop_url": "https://ebooks.bucklerfamily.estate/latest-working-theory/",
-      "buy_url": null,
-      "source_site": "bucklerfamily.estate"
+      "source_site": "bucklerfamily.estate",
+      "cover": "/covers/grievances-2025-26-0.1.0.svg"
     },
     {
       "id": "great-house-farm-wiki",

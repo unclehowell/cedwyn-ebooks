@@ -1,5 +1,10 @@
 # Changelog — Great House Farm e-book catalogue
 
+## 0.1.4 — 2026-12-27
+
+- Remove Latest Working Theory from the ebooks shelf, books.json, publications.json and sitemap (working theories belong in /theories/, not ebooks).
+- Grievances 2025/26 book page now matches the other book pages theme (sl-home eb-shop, theme.css/ebooks.css), with cover and semantic-version dropdown (v0.1.0 free).
+
 ## 0.1.3 — 2026-12-26
 
 - Add grievances-2025-26 v0.1.0 free online-text ebook: The Good, the Bad and the Ugly: Researching Great House Farm 2025/26.
