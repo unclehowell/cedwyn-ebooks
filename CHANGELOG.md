@@ -1,5 +1,9 @@
 # Changelog — Great House Farm e-book catalogue
 
+## 0.1.5 — 2026-12-27
+
+- Grievances 2025/26 re-released v0.2.0 in Senedd public enquiry report schema (mock/preliminary, last 18 months), version dropdown v0.2.0/v0.1.0, v0.1.0 preserved at /grievances-2025-26/v0.1.0/, cover v0.2.0.
+
 ## 0.1.4 — 2026-12-27
 
 - Remove Latest Working Theory from the ebooks shelf, books.json, publications.json and sitemap (working theories belong in /theories/, not ebooks).
