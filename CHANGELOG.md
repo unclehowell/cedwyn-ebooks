@@ -1,5 +1,12 @@
 # Changelog — Great House Farm e-book catalogue
 
+## [0.1.6] - 2026-12-27
+
+### Changed
+- Version labelling standardised on the shelf and across book pages: the latest released edition is v0.0.1; earlier editions are free and take negative labels in release order (-v0.0.1, -v0.0.2, …); the next edition is shown as v0.0.2 — coming soon. Version pickers open on “Select a version” and never preselect a version.
+- Bundle offers and links removed (all four books £19.96); /all-four/ now redirects to the shelf.
+- The 2025/26 grievances book cover on the shelf now uses its own cover (covers/grievances-2025-26-0.2.0.svg) instead of the shared poster; all twelve shelf covers checked present.
+
 ## 0.1.5 — 2026-12-27
 
 - Grievances 2025/26 re-released v0.2.0 in Senedd public enquiry report schema (mock/preliminary, last 18 months), version dropdown v0.2.0/v0.1.0, v0.1.0 preserved at /grievances-2025-26/v0.1.0/, cover v0.2.0.
