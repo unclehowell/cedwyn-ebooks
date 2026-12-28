@@ -1,5 +1,10 @@
 # Changelog — Great House Farm e-book catalogue
 
+## [0.1.7] - 2026-12-28
+
+- Grievances 2025/26 shelf card: v0.2.0 description and own cover, v0.2.0 latest selected with v0.1.0 retained; dashboard v0.1 published at /theories/grievances-2025-26/.
+- Removed stale Buy-all-four offer and every WordPress link (Docs library instead); books.json aligned to the 19 Dec heritage editions and grievances v0.2.0.
+
 ## [0.1.6] - 2026-12-27
 
 ### Changed
