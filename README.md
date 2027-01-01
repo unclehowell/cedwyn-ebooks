@@ -19,3 +19,6 @@ Run the PDF-reader regression check locally with:
 ```sh
 node --test tests/pdf-reader-contract.test.js
 ```
+
+## 0.1.8
+Top hero text removed 1 Jan 2027; shelf opens straight on the books. See CHANGELOG.md.
